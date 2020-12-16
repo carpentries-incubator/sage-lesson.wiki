@@ -10,14 +10,14 @@ This is a list of some textbooks that use SageMath. It is incomplete, and a wide
 
 * ["Elementos de Computação Matemática com SageMath"](https://sagectu.com.br/) (in Portuguese), Leon Silva, Marcelo Santos and Ricardo Machado, Brazilian Mathematical Society, 2019
 
-* ["Computational Mathematics with SageMath"](http://sagebook.gforge.inria.fr/english.html), Paul Zimmermann, Alexandre Casamayou, Nathann Cohen, Guillaume Connan, Thierry Dumont, Laurent Fousse, François Maltey, Matthias Meulien, Marc Mezzarobba, Clément Pernet, Nicolas M. Thiéry, Erik Bray, John Cremona, Marcelo Forets, Alexandru Ghitza, Hugh Thomas, 2018
-  - German translation: http://www.loria.fr/~zimmerma/sagebook/CalculDeutsch.pdf
-  - French version: http://sagebook.gforge.inria.fr/, 2013
+* ["Computational Mathematics with SageMath"](https://sagebook.gforge.inria.fr/english.html), Paul Zimmermann, Alexandre Casamayou, Nathann Cohen, Guillaume Connan, Thierry Dumont, Laurent Fousse, François Maltey, Matthias Meulien, Marc Mezzarobba, Clément Pernet, Nicolas M. Thiéry, Erik Bray, John Cremona, Marcelo Forets, Alexandru Ghitza, Hugh Thomas, 2018
+  - German [translation](https://www.loria.fr/~zimmerma/sagebook/CalculDeutsch.pdf)
+  - French [version](https://sagebook.gforge.inria.fr/), 2013
   
 * "Crystal Bases: Representations and Combinatorics", Daniel Bump and Anne Schilling, World Scientific, 2017
   
-* ["Elementary Number Theory: Primes, Congruences, and Secrets"](http://www.wstein.org/ent), William Stein, Springer (2008), updated in 2017
-  - Korean translation: https://www.wstein.org/ent/ent_ko.pdf, 2017
+* ["Elementary Number Theory: Primes, Congruences, and Secrets"](https://www.wstein.org/ent), William Stein, Springer (2008), updated in 2017
+  - Korean [translation](https://www.wstein.org/ent/ent_ko.pdf), 2017
   
 * "Optique géométrique", Richard Taillet, De Boeck Superieur, 2017
 
